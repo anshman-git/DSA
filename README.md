@@ -58,6 +58,7 @@ Happy problem solving!
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/anshman-git/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2418-sort-the-people](https://github.com/anshman-git/DSA/tree/master/2418-sort-the-people) |
 | [2942-find-words-containing-character](https://github.com/anshman-git/DSA/tree/master/2942-find-words-containing-character) |
+| [3019-number-of-changing-keys](https://github.com/anshman-git/DSA/tree/master/3019-number-of-changing-keys) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshman-git/DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Sorting
 |  |
