@@ -104,9 +104,14 @@ Happy problem solving!
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/anshman-git/DSA/tree/master/0191-number-of-1-bits) |
 | [1486-xor-operation-in-an-array](https://github.com/anshman-git/DSA/tree/master/1486-xor-operation-in-an-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
 | [2974-minimum-number-game](https://github.com/anshman-git/DSA/tree/master/2974-minimum-number-game) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/anshman-git/DSA/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
