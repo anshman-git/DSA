@@ -74,6 +74,7 @@ Happy problem solving!
 ## Math
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/anshman-git/DSA/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/anshman-git/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/anshman-git/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/anshman-git/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -116,4 +117,16 @@ Happy problem solving!
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/anshman-git/DSA/tree/master/0191-number-of-1-bits) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/anshman-git/DSA/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/anshman-git/DSA/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/anshman-git/DSA/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
