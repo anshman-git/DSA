@@ -109,6 +109,7 @@ Happy problem solving!
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/anshman-git/DSA/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/anshman-git/DSA/tree/master/0338-counting-bits) |
 | [1486-xor-operation-in-an-array](https://github.com/anshman-git/DSA/tree/master/1486-xor-operation-in-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -121,6 +122,7 @@ Happy problem solving!
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/anshman-git/DSA/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/anshman-git/DSA/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
