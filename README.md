@@ -29,6 +29,7 @@ Happy problem solving!
 ## Array
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/anshman-git/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/anshman-git/DSA/tree/master/0238-product-of-array-except-self) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -46,6 +47,7 @@ Happy problem solving!
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/anshman-git/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anshman-git/DSA/tree/master/0242-valid-anagram) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/anshman-git/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
@@ -67,6 +69,7 @@ Happy problem solving!
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/anshman-git/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anshman-git/DSA/tree/master/0242-valid-anagram) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
