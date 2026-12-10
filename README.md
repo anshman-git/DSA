@@ -30,6 +30,7 @@ Happy problem solving!
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/anshman-git/DSA/tree/master/0033-search-in-rotated-sorted-array) |
+| [0048-rotate-image](https://github.com/anshman-git/DSA/tree/master/0048-rotate-image) |
 | [0152-maximum-product-subarray](https://github.com/anshman-git/DSA/tree/master/0152-maximum-product-subarray) |
 | [0217-contains-duplicate](https://github.com/anshman-git/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/anshman-git/DSA/tree/master/0238-product-of-array-except-self) |
@@ -84,6 +85,7 @@ Happy problem solving!
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/anshman-git/DSA/tree/master/0048-rotate-image) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/anshman-git/DSA/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/anshman-git/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -98,6 +100,7 @@ Happy problem solving!
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/anshman-git/DSA/tree/master/0048-rotate-image) |
 | [1672-richest-customer-wealth](https://github.com/anshman-git/DSA/tree/master/1672-richest-customer-wealth) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/anshman-git/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Two Pointers
