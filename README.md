@@ -38,6 +38,7 @@ Happy problem solving!
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1550-three-consecutive-odds](https://github.com/anshman-git/DSA/tree/master/1550-three-consecutive-odds) |
+| [1572-matrix-diagonal-sum](https://github.com/anshman-git/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/anshman-git/DSA/tree/master/1672-richest-customer-wealth) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/anshman-git/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/anshman-git/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
@@ -101,6 +102,7 @@ Happy problem solving!
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/anshman-git/DSA/tree/master/0048-rotate-image) |
+| [1572-matrix-diagonal-sum](https://github.com/anshman-git/DSA/tree/master/1572-matrix-diagonal-sum) |
 | [1672-richest-customer-wealth](https://github.com/anshman-git/DSA/tree/master/1672-richest-customer-wealth) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/anshman-git/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Two Pointers
