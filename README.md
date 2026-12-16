@@ -36,6 +36,7 @@ Happy problem solving!
 | [0217-contains-duplicate](https://github.com/anshman-git/DSA/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/anshman-git/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/anshman-git/DSA/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1550-three-consecutive-odds](https://github.com/anshman-git/DSA/tree/master/1550-three-consecutive-odds) |
@@ -57,6 +58,7 @@ Happy problem solving!
 | [0217-contains-duplicate](https://github.com/anshman-git/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anshman-git/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/anshman-git/DSA/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/anshman-git/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2418-sort-the-people](https://github.com/anshman-git/DSA/tree/master/2418-sort-the-people) |
@@ -80,6 +82,7 @@ Happy problem solving!
 | [0217-contains-duplicate](https://github.com/anshman-git/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/anshman-git/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/anshman-git/DSA/tree/master/0645-set-mismatch) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2418-sort-the-people](https://github.com/anshman-git/DSA/tree/master/2418-sort-the-people) |
@@ -131,6 +134,7 @@ Happy problem solving!
 | [0191-number-of-1-bits](https://github.com/anshman-git/DSA/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
 | [0338-counting-bits](https://github.com/anshman-git/DSA/tree/master/0338-counting-bits) |
+| [0645-set-mismatch](https://github.com/anshman-git/DSA/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/anshman-git/DSA/tree/master/1486-xor-operation-in-an-array) |
 ## Heap (Priority Queue)
 |  |
