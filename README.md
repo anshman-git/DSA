@@ -47,6 +47,7 @@ Happy problem solving!
 | [2022-convert-1d-array-into-2d-array](https://github.com/anshman-git/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/anshman-git/DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2418-sort-the-people](https://github.com/anshman-git/DSA/tree/master/2418-sort-the-people) |
+| [2527-find-xor-beauty-of-array](https://github.com/anshman-git/DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/anshman-git/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/anshman-git/DSA/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2942-find-words-containing-character](https://github.com/anshman-git/DSA/tree/master/2942-find-words-containing-character) |
@@ -100,6 +101,7 @@ Happy problem solving!
 | [1822-sign-of-the-product-of-an-array](https://github.com/anshman-git/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/anshman-git/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2235-add-two-integers](https://github.com/anshman-git/DSA/tree/master/2235-add-two-integers) |
+| [2527-find-xor-beauty-of-array](https://github.com/anshman-git/DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/anshman-git/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/anshman-git/DSA/tree/master/2652-sum-multiples) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/anshman-git/DSA/tree/master/2894-divisible-and-non-divisible-sums-difference) |
@@ -140,6 +142,7 @@ Happy problem solving!
 | [0645-set-mismatch](https://github.com/anshman-git/DSA/tree/master/0645-set-mismatch) |
 | [1486-xor-operation-in-an-array](https://github.com/anshman-git/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/anshman-git/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2527-find-xor-beauty-of-array](https://github.com/anshman-git/DSA/tree/master/2527-find-xor-beauty-of-array) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
