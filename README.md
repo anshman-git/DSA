@@ -38,6 +38,7 @@ Happy problem solving!
 | [0238-product-of-array-except-self](https://github.com/anshman-git/DSA/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/anshman-git/DSA/tree/master/0645-set-mismatch) |
+| [1051-height-checker](https://github.com/anshman-git/DSA/tree/master/1051-height-checker) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1550-three-consecutive-odds](https://github.com/anshman-git/DSA/tree/master/1550-three-consecutive-odds) |
@@ -86,6 +87,7 @@ Happy problem solving!
 | [0242-valid-anagram](https://github.com/anshman-git/DSA/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/anshman-git/DSA/tree/master/0645-set-mismatch) |
+| [1051-height-checker](https://github.com/anshman-git/DSA/tree/master/1051-height-checker) |
 | [1331-rank-transform-of-an-array](https://github.com/anshman-git/DSA/tree/master/1331-rank-transform-of-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2418-sort-the-people](https://github.com/anshman-git/DSA/tree/master/2418-sort-the-people) |
@@ -186,4 +188,12 @@ Happy problem solving!
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/anshman-git/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/anshman-git/DSA/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/anshman-git/DSA/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
