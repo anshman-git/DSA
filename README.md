@@ -98,6 +98,7 @@ Happy problem solving!
 | [0048-rotate-image](https://github.com/anshman-git/DSA/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/anshman-git/DSA/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/anshman-git/DSA/tree/master/0070-climbing-stairs) |
+| [0263-ugly-number](https://github.com/anshman-git/DSA/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/anshman-git/DSA/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/anshman-git/DSA/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/anshman-git/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
