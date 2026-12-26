@@ -56,6 +56,7 @@ Happy problem solving!
 | [2974-minimum-number-game](https://github.com/anshman-git/DSA/tree/master/2974-minimum-number-game) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/anshman-git/DSA/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/anshman-git/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3842-toggle-light-bulbs](https://github.com/anshman-git/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -67,6 +68,7 @@ Happy problem solving!
 | [1832-check-if-the-sentence-is-pangram](https://github.com/anshman-git/DSA/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2418-sort-the-people](https://github.com/anshman-git/DSA/tree/master/2418-sort-the-people) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/anshman-git/DSA/tree/master/3162-find-the-number-of-good-pairs-i) |
+| [3842-toggle-light-bulbs](https://github.com/anshman-git/DSA/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -92,6 +94,7 @@ Happy problem solving!
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anshman-git/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2418-sort-the-people](https://github.com/anshman-git/DSA/tree/master/2418-sort-the-people) |
 | [2974-minimum-number-game](https://github.com/anshman-git/DSA/tree/master/2974-minimum-number-game) |
+| [3842-toggle-light-bulbs](https://github.com/anshman-git/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -137,6 +140,7 @@ Happy problem solving!
 | [2974-minimum-number-game](https://github.com/anshman-git/DSA/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/anshman-git/DSA/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/anshman-git/DSA/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/anshman-git/DSA/tree/master/3842-toggle-light-bulbs) |
 | [3959-check-good-integer](https://github.com/anshman-git/DSA/tree/master/3959-check-good-integer) |
 ## Bit Manipulation
 |  |
