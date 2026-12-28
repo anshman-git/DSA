@@ -109,6 +109,7 @@ Happy problem solving!
 | [1822-sign-of-the-product-of-an-array](https://github.com/anshman-git/DSA/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/anshman-git/DSA/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2235-add-two-integers](https://github.com/anshman-git/DSA/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/anshman-git/DSA/tree/master/2413-smallest-even-multiple) |
 | [2527-find-xor-beauty-of-array](https://github.com/anshman-git/DSA/tree/master/2527-find-xor-beauty-of-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/anshman-git/DSA/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/anshman-git/DSA/tree/master/2652-sum-multiples) |
@@ -201,4 +202,8 @@ Happy problem solving!
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/anshman-git/DSA/tree/master/1051-height-checker) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/anshman-git/DSA/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
